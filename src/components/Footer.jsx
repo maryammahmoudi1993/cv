@@ -13,8 +13,8 @@ const quickLinks = [
 const socials = [
   { href: 'https://www.linkedin.com/in/maryam-mahmoudi-8882857b/', label: 'LinkedIn profile', text: 'in' },
   { href: 'https://github.com/maryammahmoudi1993', label: 'GitHub profile', text: 'gh' },
-  // Scholar profile not yet published — owner to update once the Google Scholar page is live.
-  { href: null, label: 'Google Scholar profile (coming soon)', text: 'sc' },
+  { href: 'https://scholar.google.com/citations?user=d3IAY40AAAAJ&hl=en', label: 'Google Scholar profile', text: 'sc' },
+  { href: 'https://orcid.org/0009-0001-8049-464X', label: 'ORCID record', text: 'iD' },
   { href: `mailto:${EMAIL}`, label: 'Send an email', text: '@' },
 ];
 
