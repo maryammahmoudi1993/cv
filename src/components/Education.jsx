@@ -6,7 +6,7 @@ const education = [
     id: 'phd',
     degree: { en: 'PhD in Data Science and AI Applications', zh: '資料科學與人工智慧應用博士學位' },
     university: { en: 'National Yunlin University of Science and Technology (YunTech)', zh: '國立雲林科技大學（YunTech）' },
-    period: { en: 'Starting September 2026', zh: '2026 年 9 月起' },
+    period: { en: 'September 2026 – Present', zh: '2026 年 9 月 – 至今' },
     tinted: true,
   },
   {

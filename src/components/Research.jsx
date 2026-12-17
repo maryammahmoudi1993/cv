@@ -5,7 +5,7 @@ const strings = {
   en: {
     eyebrow: 'Research',
     statement: 'My research sits at the intersection of Explainable AI (XAI) and trustworthy systems — with a current focus on biomedical signal processing and physics-informed machine learning. I believe AI systems in high-stakes domains must be interpretable by design, not as an afterthought.',
-    phdBadge: 'Starting September 2026',
+    phdBadge: 'Since September 2026',
     phdTitle: 'PhD in Data Science and AI Applications',
     phdUniversity: 'National Yunlin University of Science and Technology (YunTech)',
     phdBody: 'Research internship at YunTech under Prof. Arun Kumar Sangaiah, combining AI research with implementation-focused software engineering.',
